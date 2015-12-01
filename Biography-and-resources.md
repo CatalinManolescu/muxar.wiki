@@ -5,3 +5,4 @@ http://www.supportnet.de/articleimage/2386878/01-Was-ist-ein-thin-client-symbol-
 https://spinspire.com/sites/spinspire.com/files/field/image/rest_api_256x256.png   
 https://cdn2.iconfinder.com/data/icons/windows-8-metro-style/128/layers.png   
 http://www.ayna.com/theme/site/sme.app/img/features/business_automation.png  
+http://iconizer.net/files/Isloo/orig/database.png  
