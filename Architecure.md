@@ -1,1 +1,1 @@
-.
+![](https://raw.githubusercontent.com/catalin-/muxar/master/docs/general%20architecture.png)
